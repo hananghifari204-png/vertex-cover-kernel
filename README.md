@@ -1,6 +1,7 @@
 ![make.fun](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)
 ![rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/hananghifari204-png/vertex-cover-kernel/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/hananghifari204-png/vertex-cover-kernel/reward.svg)
+[make.fun bounty](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
 
 # Minimum Vertex Cover — Fast Exact Graph Kernel
 
